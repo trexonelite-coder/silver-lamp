@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rayyan Bin Ashraf | Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700&display=swap');
+        body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: #030712; color: #f3f4f6; overflow-x: hidden; }
+        .bg-grid { background-image: linear-gradient(to right, rgba(255,255,255,0.05) 1px, transparent 1px), linear-gradient(to bottom, rgba(255,255,255,0.05) 1px, transparent 1px); background-size: 50px 50px; mask-image: radial-gradient(circle at center, black, transparent 80%); }
+        .hex-frame { width: 250px; height: 280px; clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%); background: linear-gradient(45deg, #6366f1, #a855f7); padding: 4px; animation: float 6s ease-in-out infinite; }
+        .hex-inner { width: 100%; height: 100%; clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%); background: #030712; overflow: hidden; }
+        .hex-inner img { width: 100%; height: 100%; object-fit: cover; }
+        @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-15px); } }
+        .glass-card { background: rgba(255, 255, 255, 0.03); backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.1); transition: 0.3s; }
+        .glass-card:hover { border-color: #6366f1; transform: translateY(-5px); }
+    </style>
+</head>
+<body>
+    <div class="fixed inset-0 bg-grid pointer-events-none"></div>
+
+    <section class="min-h-screen flex flex-col items-center justify-center px-6 text-center pt-20">
+        <div class="hex-frame mb-8" data-aos="zoom-in">
+            <div class="hex-inner"><img src="Rayyan-photo.jpg"></div>
+        </div>
+        <h1 class="text-5xl md:text-7xl font-bold mb-4 tracking-tighter" data-aos="fade-up">Rayyan Bin Ashraf</h1>
+        <div class="text-xl md:text-2xl text-indigo-400 mb-8 h-8"><span id="typed"></span></div>
+        <p class="max-w-2xl text-gray-400 mb-8" data-aos="fade-up">Highly motivated and creative Junior Developer with a focus on vibe coding—the intersection of rapid development, aesthetic UI, and intuitive user experiences.</p>
+    </section>
+
+    <section class="py-24 px-6 max-w-5xl mx-auto">
+        <h2 class="text-3xl font-bold mb-12 flex items-center gap-4" data-aos="fade-right"><span class="w-8 h-1 bg-indigo-500"></span> Professional Experience</h2>
+        <div class="glass-card p-8 rounded-3xl" data-aos="fade-up">
+            <div class="flex flex-wrap justify-between mb-6">
+                <h3 class="text-xl font-bold">Lead Freelance Web Developer</h3>
+                <span class="text-indigo-400">2024 - Present | Sharjah, UAE</span>
+            </div>
+            <ul class="space-y-4 text-gray-400">
+                <li>• <b>High-Volume Delivery:</b> Successfully designed, developed, and deployed over 200 custom websites for a diverse range of clients.</li>
+                <li>• <b>Vibe Coding Integration:</b> Utilized rapid prototyping and AI-assisted coding workflows to maintain high quality while meeting tight deadlines.</li>
+                <li>• <b>Full-Stack Management:</b> Handled everything from UI/UX design and front-end development to domain hosting and final deployment.</li>
+                <li>• <b>Client Communication:</b> Managed the full project lifecycle, including requirement gathering, feedback loops, and technical support.</li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 max-w-6xl mx-auto">
+        <h2 class="text-3xl font-bold mb-12" data-aos="fade-right">Projects</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div class="glass-card p-8 rounded-3xl" data-aos="fade-up">
+                <span class="text-xs font-bold text-indigo-400">01/2026 - 02/2026</span>
+                <h3 class="text-xl font-bold mt-2 mb-4">Sharjah Public School Homework Portal</h3>
+                <ul class="text-sm text-gray-400 space-y-3">
+                    <li>• <b>The Solution:</b> Engineered a custom web application for student homework submissions to streamline the digital workflow between students and teachers.</li>
+                    <li>• <b>Technical Impact:</b> Integrated secure file upload functionality and a clean dashboard for tracking submission statuses.</li>
+                    <li>• <b>Result:</b> Successfully deployed a practical tool used within an educational environment, focusing on reliability and ease of use.</li>
+                </ul>
+            </div>
+            <div class="glass-card p-8 rounded-3xl" data-aos="fade-up" data-aos-delay="100">
+                <span class="text-xs font-bold text-indigo-400">08/2025</span>
+                <h3 class="text-xl font-bold mt-2 mb-4">Trexon Website</h3>
+                <ul class="text-sm text-gray-400 space-y-3">
+                    <li>• <b>The Concept:</b> Conceptualized an entire automotive brand identity and built a high-performance landing page to showcase vehicle specs and brand philosophy.</li>
+                    <li>• <b>Design Philosophy:</b> Implemented advanced CSS layouts and high-fidelity imagery to create a premium, "luxury-vibe" user experience.</li>
+                    <li>• <b>Tools Used:</b> Next.js, Tailwind CSS, and Framer Motion for animations.</li>
+                </ul>
+            </div>
+            <div class="glass-card p-8 rounded-3xl" data-aos="fade-up">
+                <span class="text-xs font-bold text-indigo-400">01/2026</span>
+                <h3 class="text-xl font-bold mt-2 mb-4">The Vibe Coding Beginner Course</h3>
+                <ul class="text-sm text-gray-400 space-y-3">
+                    <li>• <b>The Build:</b> Created a comprehensive educational platform and curriculum designed to teach beginners the "Vibe Coding" methodology.</li>
+                    <li>• <b>Innovation:</b> Developed a custom website to host video modules, code snippets, and interactive learning resources.</li>
+                    <li>• <b>Impact:</b> Empowering the next generation of coders to bridge the gap between AI tools and creative execution.</li>
+                </ul>
+            </div>
+            <div class="glass-card p-8 rounded-3xl" data-aos="fade-up" data-aos-delay="100">
+                <span class="text-xs font-bold text-indigo-400">06/2025 - 09/2026</span>
+                <h3 class="text-xl font-bold mt-2 mb-4">Family & Personal Portfolio Suite</h3>
+                <ul class="text-sm text-gray-400 space-y-3">
+                    <li>• <b>The Project:</b> Designed and deployed a series of professional portfolios for multiple clients.</li>
+                    <li>• <b>Strategy:</b> Tailored each site to the specific industry of the individual, ensuring personal branding was consistent and professional.</li>
+                    <li>• <b>Outcome:</b> Created responsive, SEO-optimized sites that serve as primary digital resumes.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12">
+        <div data-aos="fade-right">
+            <h2 class="text-3xl font-bold mb-8">Education</h2>
+            <div class="glass-card p-8 rounded-3xl">
+                <h3 class="font-bold text-lg">Sharjah Public School</h3>
+                <p class="text-indigo-400 mb-4">Student | 2021 - Present</p>
+                <ul class="text-gray-400 space-y-2 text-sm">
+                    <li>• <b>Focus:</b> Computer Science, Advanced Mathematics, and Creative Technology.</li>
+                    <li>• <b>Relevant Projects:</b> Developed the official school homework submission application.</li>
+                    <li>• <b>Extracurriculars:</b> Coding Club Leader / Tech Volunteer</li>
+                </ul>
+            </div>
+        </div>
+        <div data-aos="fade-left">
+            <h2 class="text-3xl font-bold mb-8">Certificates</h2>
+            <div class="space-y-4">
+                <div class="glass-card p-6 rounded-2xl">
+                    <p class="font-bold">Google Certified Educator (K-12)</p>
+                    <p class="text-xs text-gray-500 mb-2">• Cloud Collaboration | • Digital Pedagogy | • Data Management</p>
+                </div>
+                <div class="glass-card p-6 rounded-2xl">
+                    <p class="font-bold">AI-Assisted Development (Vibe Coding) Specialist</p>
+                    <p class="text-xs text-gray-500 mb-2">• Prompt Engineering | • Rapid Prototyping | • Modern Tooling</p>
+                </div>
+                <div class="glass-card p-6 rounded-2xl">
+                    <p class="font-bold">Responsive Web Design Professional</p>
+                    <p class="text-xs text-gray-500 mb-2">• Mobile-First Design | • Web Accessibility | • Visual Architecture</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-20 text-center border-t border-white/5">
+        <h2 class="text-3xl font-bold mb-6">Let's Connect</h2>
+        <p class="text-indigo-400 mb-8">rayyanbinashraf123321@gmail.com</p>
+        <div class="flex justify-center gap-6 text-2xl">
+            <a href="https://link.dev/rayyanbin" target="_blank" class="hover:text-indigo-500 transition"><i class="fa-solid fa-link"></i></a>
+            <a href="tel:0522692417" class="hover:text-indigo-500 transition"><i class="fa-solid fa-phone"></i></a>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 1000, once: true });
+        new Typed('#typed', {
+            strings: ['Al Assisted Developer', 'Vibe Coding Specialist', 'Lead Freelance Web Developer'],
+            typeSpeed: 50, backSpeed: 30, loop: true
+        });
+    </script>
+</body>
+</html>
